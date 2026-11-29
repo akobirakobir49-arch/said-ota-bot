@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1472,
+  "topic": "Seylon va Kassiya dolchini: Kumarin toksini va to'g'ri dolchin tanlash ilmi",
+  "category": "Ziravorlar va kraviy o'tlar",
+  "rubric": "useful",
+  "published_at": "2026-11-29T09:00:01+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-11-29T15:00:01+05:00",
+  "quiz": {
+    "question": "Haqiqiy Seylon dolchinini tayog‘ining ko‘rinishiga qarab qanday ajratish mumkin?",
+    "options": [
+      "U bitta qalin va juda qattiq po‘stloqdan iborat bo‘ladi",
+      "U sigara kabi ko‘p qatlamli, yupqa va mo‘rt bo‘ladi",
+      "U doimo to‘q qora rangda va hidi mutlaqo bo‘lmaydi",
+      "U sirtdan silliq va oson bukilmaydigan naycha ko‘rinishida bo‘ladi"
+    ],
+    "correct_index": 1,
+    "explanation": "Seylon dolchini ko‘p qatlamli, yupqa va qo‘l bilan oson eziladigan nozik po‘stloqlardan tashkil topadi."
+  }
+}
