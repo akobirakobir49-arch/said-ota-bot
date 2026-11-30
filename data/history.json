@@ -1430,5 +1430,13 @@
     "topic": "Qo'y go'shti: Tarixiy sirlar, til jumboqlari va g'aroyib an'analar",
     "title": "Qo'y go'shti haqida 4 ta hayratlanarli fakt",
     "message_id": 1475
+  },
+  {
+    "datetime": "2026-11-30T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Choy va ichimliklar",
+    "topic": "Na'matak choyi (Rosehip tea) va Termosda damlash kimyosi: Vitamin C ni saqlab qolish ilmi",
+    "title": "Na'matak choyini termosda to'g'ri damlash sirlari",
+    "message_id": 1481
   }
 ]
