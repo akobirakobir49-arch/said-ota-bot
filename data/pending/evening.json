@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1518,
+  "topic": "Tuxum (Oddiy tovuq tuxumining yashirin anatomik va biologik mo'jizalari)",
+  "category": "Tuxum",
+  "rubric": "facts",
+  "published_at": "2026-12-02T17:00:02+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-02T20:00:02+05:00",
+  "quiz": {
+    "question": "Xom tuxumni chaqqanda sarig'iga yopishgan buralgan oq ipcha (xalaza) nimani anglatadi?",
+    "options": [
+      "Tuxumning eskirganini",
+      "Tuxumning eng yangi va sifatli ekanini",
+      "Tuxum ichida virus borligini",
+      "Tuxum oqsili yetishmasligini"
+    ],
+    "correct_index": 1,
+    "explanation": "Xalaza ipchasi sariqni markazda tutib turuvchi tabiiy amortizatordir. Ipcha qanchalik yaqqol ko‘rinsa, tuxum shunchalik yangi va sifatli hisoblanadi."
+  }
+}
