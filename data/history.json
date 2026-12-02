@@ -1462,5 +1462,13 @@
     "topic": "Panettone — qishki afsonaviy non",
     "title": "Panettone haqida 4 ta hayratlanarli fakt",
     "message_id": 1502
+  },
+  {
+    "datetime": "2026-12-02T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Sut mahsulotlari (sut, qatiq, tvorog, pishloq)",
+    "topic": "Kefir va Qatiq o'rtasidagi mikrobiologik farq va Kefiran ilmi",
+    "title": "Kefir va qatiq o'rtasidagi ilmiy farqlar va kefiran foydasi",
+    "message_id": 1510
   }
 ]
