@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1525,
+  "topic": "No'xat va dukkaklilarni ivitish kimyosi: Qorin dam bo'lishining oldini olish va pishirish sirlari",
+  "category": "Yormalar va dukkaklilar (guruch, grechka, no'xat, loviya)",
+  "rubric": "useful",
+  "published_at": "2026-12-03T09:00:01+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-03T15:00:01+05:00",
+  "quiz": {
+    "question": "No‘xat ivitilgan suvni nega taomga qo‘shmay to‘kib tashlash kerak?",
+    "options": [
+      "Suvda gaz va noqulaylik chaqiruvchi moddalar to‘planadi",
+      "Suv taomning rangini mutlaqo qoraytirib yuboradi",
+      "Suv no‘xatning barcha foydali oqsilini yuvib ketadi",
+      "Suv sababli no‘xat umuman pishmay qattiq bo‘lib qoladi"
+    ],
+    "correct_index": 0,
+    "explanation": "Ivitilgan suvda organizm hazm qila olmaydigan gaz hosil qiluvchi shakar va fiting kislotasi to‘planadi."
+  }
+}

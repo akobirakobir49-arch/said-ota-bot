@@ -1478,5 +1478,13 @@
     "topic": "Tuxum (Oddiy tovuq tuxumining yashirin anatomik va biologik mo'jizalari)",
     "title": "Tuxum haqida 4 ta hayratlanarli fakt",
     "message_id": 1518
+  },
+  {
+    "datetime": "2026-12-03T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Yormalar va dukkaklilar (guruch, grechka, no'xat, loviya)",
+    "topic": "No'xat va dukkaklilarni ivitish kimyosi: Qorin dam bo'lishining oldini olish va pishirish sirlari",
+    "title": "No'xat va dukkaklilarni ivitish sirlari",
+    "message_id": 1525
   }
 ]
