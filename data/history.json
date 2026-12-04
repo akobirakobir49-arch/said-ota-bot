@@ -1494,5 +1494,13 @@
     "topic": "Tovuq go'shti",
     "title": "Tovuq go'shti haqida 4 ta hayratlanarli fakt",
     "message_id": 1536
+  },
+  {
+    "datetime": "2026-12-04T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Yog'lar (paxta, kungaboqar, zaytun, sariyog')",
+    "topic": "Paxta yog'idagi gossipol toksini va «yog'ni tutatish» an'anasining oshxona kimyosi",
+    "title": "Paxta yog'ini tutatish haqida ilmiy tahlil",
+    "message_id": 1542
   }
 ]

@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1542,
+  "topic": "Paxta yog'idagi gossipol toksini va «yog'ni tutatish» an'anasining oshxona kimyosi",
+  "category": "Yog'lar (paxta, kungaboqar, zaytun, sariyog')",
+  "rubric": "useful",
+  "published_at": "2026-12-04T09:00:01+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-04T15:00:01+05:00",
+  "quiz": {
+    "question": "Nima uchun tozalangan paxta yog'ini ko'k tutun chiqquncha tutatish tavsiya etilmaydi?",
+    "options": [
+      "Yog'dagi gossipol moddasi qayta paydo bo'ladi",
+      "Foydali E vitamini parchalanib, zararli tutun hosil bo'ladi",
+      "Yog'ning ta'mi juda shirin bo'lib ketadi",
+      "Yog'ning pishirish harorati pasayib ketadi"
+    ],
+    "correct_index": 1,
+    "explanation": "Tozalangan yog'ni 230°C dan yuqori haroratda kuydirish undagi E vitaminini yo'qotadi va akrolein tutunini hosil qiladi."
+  }
+}
