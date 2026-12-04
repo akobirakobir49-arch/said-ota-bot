@@ -1502,5 +1502,13 @@
     "topic": "Paxta yog'idagi gossipol toksini va «yog'ni tutatish» an'anasining oshxona kimyosi",
     "title": "Paxta yog'ini tutatish haqida ilmiy tahlil",
     "message_id": 1542
+  },
+  {
+    "datetime": "2026-12-04T17:00:01+05:00",
+    "slot": "evening",
+    "category": "Qo'y go'shti",
+    "topic": "Qo'y go'shti",
+    "title": "Qo'y go'shti haqida 4 ta hayratlanarli fakt",
+    "message_id": 1550
   }
 ]

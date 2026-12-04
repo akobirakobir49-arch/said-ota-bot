@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1550,
+  "topic": "Qo'y go'shti",
+  "category": "Qo'y go'shti",
+  "rubric": "facts",
+  "published_at": "2026-12-04T17:00:01+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-04T20:00:01+05:00",
+  "quiz": {
+    "question": "Qo‘y go‘shtiga o‘ziga xos xushbo‘y va boy ta’m beruvchi noyob birikma qaysi?",
+    "options": [
+      "Laminariya elementi",
+      "MOA yog‘ kislotasi",
+      "Natriy xlorid",
+      "Omega-3 fermenti"
+    ],
+    "correct_index": 1,
+    "explanation": "Qo‘y go‘shtidagi 4-metiloktanoyik kislota (MOA) deb ataluvchi tarmoqlangan kislota unga o‘ziga xos mazali va boy ta’m bag‘ishlaydi."
+  }
+}
