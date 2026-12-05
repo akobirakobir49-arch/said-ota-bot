@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1561,
+  "topic": "Muskat yong'og'i (Nutmeg)",
+  "category": "Ziravorlar va kraviy o'tlar",
+  "rubric": "facts",
+  "published_at": "2026-12-05T17:00:01+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-05T20:00:01+05:00",
+  "quiz": {
+    "question": "1667-yildagi shartnomaga ko‘ra, inglizlar muskat yong‘og‘i yetishtiriladigan orol evaziga gollandlarga qaysi hududni topshirishgan?",
+    "options": [
+      "London markazini",
+      "Bugungi Manxetten (Nyu-York) orolini",
+      "Gavay orollarini",
+      "Singapur portini"
+    ],
+    "correct_index": 1,
+    "explanation": "Breda shartnomasiga ko‘ra, inglizlar muskat monopoliya manbasi bo‘lgan mitti Run oroli evaziga Gollandiyaga Nyu-Amsterdamni (hozirgi Manxetten) berishgan."
+  }
+}
