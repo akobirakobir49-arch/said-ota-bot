@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1557,
+  "topic": "Sabzi va Beta-karotin (A vitamini) bio-olishuvchanligi kimyosi",
+  "category": "Sabzavotlar va ko'katlar",
+  "rubric": "useful",
+  "published_at": "2026-12-05T09:00:01+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-05T15:00:01+05:00",
+  "quiz": {
+    "question": "Sabzidan Vitamin A (beta-karotin) organizmga maksimal so‘rilishi uchun nima qilish kerak?",
+    "options": [
+      "Uni faqat xomligicha, hech narsa qo‘shmay yeyish",
+      "Ozgina yog‘ bilan pishirish yoki salatga yog‘ qo‘shish",
+      "Po‘stlog‘ini iloji boricha qalinroq archish",
+      "Sabzini kamida 2 soat suvda bo‘ktirib qo‘yish"
+    ],
+    "correct_index": 1,
+    "explanation": "Beta-karotin yog‘da eriydigan pigmentdir. Sabzini ozgina yog‘ bilan pishirish Vitamin A so‘rilishini 6,5 baravargacha oshiradi."
+  }
+}

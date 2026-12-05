@@ -1510,5 +1510,13 @@
     "topic": "Qo'y go'shti",
     "title": "Qo'y go'shti haqida 4 ta hayratlanarli fakt",
     "message_id": 1550
+  },
+  {
+    "datetime": "2026-12-05T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Sabzavotlar va ko'katlar",
+    "topic": "Sabzi va Beta-karotin (A vitamini) bio-olishuvchanligi kimyosi",
+    "title": "Sabzi va Vitamin A bio-olishuvchanligi kimyosi",
+    "message_id": 1557
   }
 ]
