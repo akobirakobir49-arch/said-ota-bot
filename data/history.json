@@ -1534,5 +1534,13 @@
     "topic": "Mandarin va sitrus mevalaridagi oq ipchalar (Albedo) ilmi",
     "title": "Mandarin va sitrus mevalaridagi oq ipchalar foydasi",
     "message_id": 1568
+  },
+  {
+    "datetime": "2026-12-06T17:00:02+05:00",
+    "slot": "evening",
+    "category": "Bolalar oziq-ovqati (mahsulot tanlash va saqlash)",
+    "topic": "Oynavor bankachadagi bolalar pyuresi",
+    "title": "Bolalar pyuresi tarixi va vakuum siri",
+    "message_id": 1571
   }
 ]
