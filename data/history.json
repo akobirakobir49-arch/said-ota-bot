@@ -1542,5 +1542,13 @@
     "topic": "Oynavor bankachadagi bolalar pyuresi",
     "title": "Bolalar pyuresi tarixi va vakuum siri",
     "message_id": 1571
+  },
+  {
+    "datetime": "2026-12-07T09:00:02+05:00",
+    "slot": "morning",
+    "category": "Asal va tabiiy shirinliklar",
+    "topic": "Asalning qotishi (kristallanishi) va issiqlik kimyosi: Nega qotgan asal soxta emas va uni choyga qachon solish kerak?",
+    "title": "Asalning qotishi va to'g'ri iste'mol qilish sirlari",
+    "message_id": 1576
   }
 ]
