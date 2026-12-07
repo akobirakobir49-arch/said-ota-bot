@@ -1550,5 +1550,13 @@
     "topic": "Asalning qotishi (kristallanishi) va issiqlik kimyosi: Nega qotgan asal soxta emas va uni choyga qachon solish kerak?",
     "title": "Asalning qotishi va to'g'ri iste'mol qilish sirlari",
     "message_id": 1576
+  },
+  {
+    "datetime": "2026-12-07T17:00:01+05:00",
+    "slot": "evening",
+    "category": "Tuxum",
+    "topic": "Tuxum",
+    "title": "Tuxum haqida 4 ta hayratlanarli fakt",
+    "message_id": 1583
   }
 ]

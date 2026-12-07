@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1583,
+  "topic": "Tuxum",
+  "category": "Tuxum",
+  "rubric": "facts",
+  "published_at": "2026-12-07T17:00:01+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-07T20:00:01+05:00",
+  "quiz": {
+    "question": "Ginnes rekordiga ko‘ra, xom tuxum sindirilmasdan eng uzoq qancha masofaga otib tutib olingan?",
+    "options": [
+      "50,2 metr",
+      "75,8 metr",
+      "98,51 metr",
+      "120,4 metr"
+    ],
+    "correct_index": 2,
+    "explanation": "1978-yilda Texasda o‘rnatilgan rekordda xom tuxum 98,51 metr masofaga otilib, sinmasdan tutib olingan."
+  }
+}
