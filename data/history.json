@@ -1558,5 +1558,13 @@
     "topic": "Tuxum",
     "title": "Tuxum haqida 4 ta hayratlanarli fakt",
     "message_id": 1583
+  },
+  {
+    "datetime": "2026-12-08T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Oziq-ovqat xavfsizligi va sifatini tanlash",
+    "topic": "Pishirilgan guruch va palovni saqlash: Bacillus cereus bakteriyasi va issiqlikka chidamli Cereulide toksini",
+    "title": "Pishirilgan palov va guruchni saqlash qoidalari",
+    "message_id": 1589
   }
 ]
