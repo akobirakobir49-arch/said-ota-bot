@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1600,
+  "topic": "Yasmiq (Lentil)",
+  "category": "Yormalar va dukkaklilar (guruch, grechka, no'xat, loviya)",
+  "rubric": "facts",
+  "published_at": "2026-12-08T17:00:02+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-08T20:00:02+05:00",
+  "quiz": {
+    "question": "Optikadagi va kameralardagi «linza» so‘zi qaysi mahsulot nomi va shakli bilan bog‘liq?",
+    "options": [
+      "Noxat",
+      "Yasmiq",
+      "Qahva donasi",
+      "Murch donasi"
+    ],
+    "correct_index": 1,
+    "explanation": "XVII asrda ilk optik shishalar kashf etilganda ularning shakli yasmiq donasiga («lens») o‘xshagani uchun shunday nomlangan."
+  }
+}
