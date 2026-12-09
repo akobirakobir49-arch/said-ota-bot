@@ -1574,5 +1574,13 @@
     "topic": "Yasmiq (Lentil)",
     "title": "Yasmiq haqida 4 ta hayratlanarli fakt",
     "message_id": 1600
+  },
+  {
+    "datetime": "2026-12-09T09:00:04+05:00",
+    "slot": "morning",
+    "category": "Qo'y go'shti",
+    "topic": "Qo'y go'shtidagi spesifik hid kimyosi (BCFA) va uni oshxonada bartaraf etish ilmi",
+    "title": "Qo'y go'shtidagi hid va uni kamaytirish sirlari",
+    "message_id": 1605
   }
 ]
