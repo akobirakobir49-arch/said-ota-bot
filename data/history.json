@@ -1582,5 +1582,13 @@
     "topic": "Qo'y go'shtidagi spesifik hid kimyosi (BCFA) va uni oshxonada bartaraf etish ilmi",
     "title": "Qo'y go'shtidagi hid va uni kamaytirish sirlari",
     "message_id": 1605
+  },
+  {
+    "datetime": "2026-12-09T17:00:02+05:00",
+    "slot": "evening",
+    "category": "Muzlatilgan mahsulotlar",
+    "topic": "Muzlatilgan yashil no'xat",
+    "title": "Muzlatilgan yashil no'xat haqida faktlar",
+    "message_id": 1612
   }
 ]
