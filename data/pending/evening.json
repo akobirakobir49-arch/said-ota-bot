@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1628,
+  "topic": "Ananas",
+  "category": "Mevalar (mavsumiy va import)",
+  "rubric": "facts",
+  "published_at": "2026-12-10T17:00:01+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-10T20:00:01+05:00",
+  "quiz": {
+    "question": "Bir tup ananas o‘simligi o‘z umri davomida nechta meva beradi?",
+    "options": [
+      "Har yili 2-3 ta",
+      "Faqat bitta meva",
+      "Har mavsumda 5 ta",
+      "O‘nlab mevalar"
+    ],
+    "correct_index": 1,
+    "explanation": "Bir tup ananas o‘simligi o‘z umri davomida FAQAT BITTA meva tugadi va u yetilguncha 2 yildan 3 yilgacha vaqt ketadi."
+  }
+}
