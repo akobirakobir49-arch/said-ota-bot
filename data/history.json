@@ -1606,5 +1606,13 @@
     "topic": "Ananas",
     "title": "Ananas haqida 4 ta hayratlanarli fakt",
     "message_id": 1628
+  },
+  {
+    "datetime": "2026-12-11T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Un va non mahsulotlari",
+    "topic": "Nonni muzlatish va qayta isitish kimyosi: Chidamli kraxmal (Resistant Starch)",
+    "title": "Nonni muzlatish va qayta isitish foydasi",
+    "message_id": 1632
   }
 ]
