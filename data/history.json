@@ -1622,5 +1622,13 @@
     "topic": "Quruq xurmo (Finik) — cho'lning mo'jizaviy mevasi",
     "title": "Quruq xurmo haqida 4 ta fakt",
     "message_id": 1643
+  },
+  {
+    "datetime": "2026-12-12T09:00:02+05:00",
+    "slot": "morning",
+    "category": "Baliq va dengiz mahsulotlari",
+    "topic": "Skumbriya baliqining yashirin foydasi va xavfsiz muzdan tushirish kimyosi",
+    "title": "Skumbriya foydasi va to'g'ri eritish siri",
+    "message_id": 1649
   }
 ]
