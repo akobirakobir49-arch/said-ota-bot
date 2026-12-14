@@ -1662,5 +1662,13 @@
     "topic": "Mol go'shti rangi va «qizil suv» ilmi: Mioqlobin oqsili hamda tazalik kimyosi",
     "title": "Mol go'shti rangi va qizil suv haqida haqiqat",
     "message_id": 1674
+  },
+  {
+    "datetime": "2026-12-14T17:00:01+05:00",
+    "slot": "evening",
+    "category": "Oziq-ovqat xavfsizligi va sifatini tanlash",
+    "topic": "Tabiiy vanil va uning sirli ilmi",
+    "title": "Tabiiy vanil va uning sirli ilmi haqida post",
+    "message_id": 1684
   }
 ]
