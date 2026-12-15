@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1689,
+  "topic": "Perga (Asalari noni): Tabiatning fermentlangan super-mahsuloti va biologik so'rilish ilmi",
+  "category": "Asal va tabiiy shirinliklar",
+  "rubric": "useful",
+  "published_at": "2026-12-15T09:00:02+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-15T15:00:02+05:00",
+  "quiz": {
+    "question": "Nega Perga (asalari noni) oddiy gul changiga qaraganda organizmga osonroq so‘riladi?",
+    "options": [
+      "Chunki u yuqori haroratda quritiladi",
+      "Chunki asalarilar uni fermentatsiyadan o‘tkazadi",
+      "Chunki unga sun’iy vitaminlar qo‘shiladi",
+      "Chunki u suvda batamom erib ketadi"
+    ],
+    "correct_index": 1,
+    "explanation": "Asalarilar gul changini uya ichida fermentatsiyadan o‘tkazganda qattiq qobig‘i yoriladi va oziq maddalari 3-4 barobar oson so‘riladi."
+  }
+}
