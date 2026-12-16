@@ -1686,5 +1686,13 @@
     "topic": "Muzlatilgan pitssa",
     "title": "Muzlatilgan pitssa haqida 4 ta fakt",
     "message_id": 1693
+  },
+  {
+    "datetime": "2026-12-16T09:00:02+05:00",
+    "slot": "morning",
+    "category": "Qo'y go'shti",
+    "topic": "Qo'y go'shtidagi kollagen va sekin dimlash ilmi",
+    "title": "Qo'y go'shtini sekin dimlash va kollagen kimyosi",
+    "message_id": 1700
   }
 ]
