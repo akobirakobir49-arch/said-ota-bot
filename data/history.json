@@ -1694,5 +1694,13 @@
     "topic": "Qo'y go'shtidagi kollagen va sekin dimlash ilmi",
     "title": "Qo'y go'shtini sekin dimlash va kollagen kimyosi",
     "message_id": 1700
+  },
+  {
+    "datetime": "2026-12-16T17:00:02+05:00",
+    "slot": "evening",
+    "category": "Ziravorlar va kraviy o'tlar",
+    "topic": "Zafaron (Saffron)",
+    "title": "Zafaron haqida 4 ta hayratlanarli fakt",
+    "message_id": 1716
   }
 ]

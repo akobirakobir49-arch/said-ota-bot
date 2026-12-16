@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1716,
+  "topic": "Zafaron (Saffron)",
+  "category": "Ziravorlar va kraviy o'tlar",
+  "rubric": "facts",
+  "published_at": "2026-12-16T17:00:02+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-16T20:00:02+05:00",
+  "quiz": {
+    "question": "1 kg quruq zafaron olish uchun qancha gul inson qo‘li bilan terilishi kerak?",
+    "options": [
+      "50 000 ta",
+      "100 000 ta",
+      "150 000 ta",
+      "300 000 ta"
+    ],
+    "correct_index": 2,
+    "explanation": "1 kg zafaron uchun taxminan 150 000 ta gul kerak bo'ladi, chunki har bir gulda atigi 3 ta qizil ipcha bor."
+  }
+}
