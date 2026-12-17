@@ -1702,5 +1702,13 @@
     "topic": "Zafaron (Saffron)",
     "title": "Zafaron haqida 4 ta hayratlanarli fakt",
     "message_id": 1716
+  },
+  {
+    "datetime": "2026-12-17T09:00:02+05:00",
+    "slot": "morning",
+    "category": "Yog'lar (paxta, kungaboqar, zaytun, sariyog')",
+    "topic": "Zaytun va kungaboqar yog'ida qovurish kimyosi: Tutash nuqtasi (Smoke point) va oksidlanish barqarorligi ilmi",
+    "title": "Zaytun va kungaboqar yog'ida qovurish ilmi",
+    "message_id": 1724
   }
 ]
