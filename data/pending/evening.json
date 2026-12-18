@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1754,
+  "topic": "Indeyka (Hindushka) go'shti",
+  "category": "Tovuq go'shti va parranda",
+  "rubric": "facts",
+  "published_at": "2026-12-18T17:00:02+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-18T20:00:02+05:00",
+  "quiz": {
+    "question": "1968-yilda 'Apollo 8' astronavtlari koinotda birinchi marta qaysi issiq taomni iste'mol qilishgan?",
+    "options": [
+      "Konservalangan mol go'shti",
+      "Sousli issiq indeyka go'shti",
+      "Muzlatilgan baliq sousi bilan",
+      "Sabzavotli sous-pyure"
+    ],
+    "correct_index": 1,
+    "explanation": "1968-yilda astronavtlar koinot tarixida ilk bor kukunli emas, chinakam sousli issiq indeyka go'shtini iste'mol qilishgan."
+  }
+}
