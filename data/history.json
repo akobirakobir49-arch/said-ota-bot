@@ -1734,5 +1734,13 @@
     "topic": "Indeyka (Hindushka) go'shti",
     "title": "Indeyka go'shti haqida 4 ta fakt",
     "message_id": 1754
+  },
+  {
+    "datetime": "2026-12-19T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Sabzavotlar va ko'katlar",
+    "topic": "Lavlagi (Beetroot): Nitratlar kimyosi, betalain pigmentlari va pishirish sirlari",
+    "title": "Lavlagini to'g'ri pishirish va foydali xususiyatlari",
+    "message_id": 1764
   }
 ]
