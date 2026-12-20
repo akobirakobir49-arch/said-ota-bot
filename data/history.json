@@ -1750,5 +1750,13 @@
     "topic": "Losos baliqlari",
     "title": "Losos baliqlari haqida 4 ta hayratlanarli fakt",
     "message_id": 1767
+  },
+  {
+    "datetime": "2026-12-20T09:00:29+05:00",
+    "slot": "morning",
+    "category": "Oziq-ovqat xavfsizligi va sifatini tanlash",
+    "topic": "Sanoat mayonezi va bayram salatlari: pH kislotaligi, Salmonella va 2 soat qoidasi kimyosi",
+    "title": "Mayonezli salatlarni saqlash va pH kislotaligi",
+    "message_id": 1777
   }
 ]

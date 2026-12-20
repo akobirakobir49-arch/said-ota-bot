@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1777,
+  "topic": "Sanoat mayonezi va bayram salatlari: pH kislotaligi, Salmonella va 2 soat qoidasi kimyosi",
+  "category": "Oziq-ovqat xavfsizligi va sifatini tanlash",
+  "rubric": "useful",
+  "published_at": "2026-12-20T09:00:29+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-20T15:00:29+05:00",
+  "quiz": {
+    "question": "Mayonezli salat xona haroratida ko‘pi bilan qancha vaqt turishi xavfsiz hisoblanadi?",
+    "options": [
+      "5 soat",
+      "2 soat",
+      "8 soat",
+      "12 soat"
+    ],
+    "correct_index": 1,
+    "explanation": "FDA va CDC ta'kidlashicha, xona haroratida 2 soatdan ortiq qolgan salatlarda bakteriyalar jadal ko'paya boshlaydi."
+  }
+}
