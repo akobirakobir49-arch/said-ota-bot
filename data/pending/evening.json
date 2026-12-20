@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1781,
+  "topic": "Kakao va issiq shokolad",
+  "category": "Choy va ichimliklar",
+  "rubric": "facts",
+  "published_at": "2026-12-20T17:00:24+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-20T20:00:24+05:00",
+  "quiz": {
+    "question": "Qadimda kakao donalari pul o‘rnida o‘tgan paytlarda 1 ta quyon nechta kakao donasiga sotib olingan?",
+    "options": [
+      "10 ta",
+      "30 ta",
+      "50 ta",
+      "100 ta"
+    ],
+    "correct_index": 1,
+    "explanation": "16-asr tarixiy hujjatlariga ko‘ra, 1 ta pomidor 1 ta kakao donasiga, 1 ta quyon esa 30 ta donaga sotib olingan."
+  }
+}

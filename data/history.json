@@ -1758,5 +1758,13 @@
     "topic": "Sanoat mayonezi va bayram salatlari: pH kislotaligi, Salmonella va 2 soat qoidasi kimyosi",
     "title": "Mayonezli salatlarni saqlash va pH kislotaligi",
     "message_id": 1777
+  },
+  {
+    "datetime": "2026-12-20T17:00:24+05:00",
+    "slot": "evening",
+    "category": "Choy va ichimliklar",
+    "topic": "Kakao va issiq shokolad",
+    "title": "Kakao va issiq shokolad haqida 4 ta hayratlanarli fakt",
+    "message_id": 1781
   }
 ]
