@@ -1774,5 +1774,13 @@
     "topic": "Quruq o'rik (Turshak va qaysi): Yorqin zargaldoq va to'q jigarrang o'rtasidagi kimyoviy farq hamda E220 konservanti ilmi",
     "title": "Turshak turlari va ularni to'g'ri tayyorlash siri",
     "message_id": 1792
+  },
+  {
+    "datetime": "2026-12-21T17:00:01+05:00",
+    "slot": "evening",
+    "category": "Bolalar oziq-ovqati (mahsulot tanlash va saqlash)",
+    "topic": "Bolalar quruq sut aralashmasi (Infant formula)",
+    "title": "Bolalar quruq sut aralashmasi haqida faktlar",
+    "message_id": 1795
   }
 ]
