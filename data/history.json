@@ -1790,5 +1790,13 @@
     "topic": "Mol go'shtini ichimlik sodasi bilan yumshatish kimyosi («Velveting» usuli)",
     "title": "Mol go'shtini soda bilan yumshatish siri",
     "message_id": 1799
+  },
+  {
+    "datetime": "2026-12-22T17:00:02+05:00",
+    "slot": "evening",
+    "category": "Konservalar va tayyor mahsulotlar",
+    "topic": "Konservalangan shprot baliqlari",
+    "title": "Shprot baliqlari haqida qiziqarli faktlar",
+    "message_id": 1807
   }
 ]
