@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1799,
+  "topic": "Mol go'shtini ichimlik sodasi bilan yumshatish kimyosi («Velveting» usuli)",
+  "category": "Mol go'shti",
+  "rubric": "useful",
+  "published_at": "2026-12-22T09:00:01+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-22T15:00:01+05:00",
+  "quiz": {
+    "question": "Mol go‘shtini sodali eritmada ushlab turish uning namligiga qanday ta’sir qiladi?",
+    "options": [
+      "Go‘sht sirti qattiqlashib, namlik butunlay yo‘qoladi",
+      "Namlikni 20-30% ga ko‘proq saqlab qolishga yordam beradi",
+      "Namlikni 50% ga kamaytirib, go‘shtni quritadi",
+      "Go‘shtning namlik ko‘rsatkichiga umuman ta’sir qilmaydi"
+    ],
+    "correct_index": 1,
+    "explanation": "Ishqoriy muhit mushak tolalarining siqilishiga yo‘l qo‘ymaydi va go‘sht pishganda namlikni 20-30% ko‘proq saqlab qoladi."
+  }
+}

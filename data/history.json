@@ -1782,5 +1782,13 @@
     "topic": "Bolalar quruq sut aralashmasi (Infant formula)",
     "title": "Bolalar quruq sut aralashmasi haqida faktlar",
     "message_id": 1795
+  },
+  {
+    "datetime": "2026-12-22T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Mol go'shti",
+    "topic": "Mol go'shtini ichimlik sodasi bilan yumshatish kimyosi («Velveting» usuli)",
+    "title": "Mol go'shtini soda bilan yumshatish siri",
+    "message_id": 1799
   }
 ]
