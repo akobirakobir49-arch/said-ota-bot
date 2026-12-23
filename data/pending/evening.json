@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1815,
+  "topic": "Tabiiy asal va uning yashirin mo'jizalari",
+  "category": "Asal va tabiiy shirinliklar",
+  "rubric": "facts",
+  "published_at": "2026-12-23T17:00:01+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-23T20:00:01+05:00",
+  "quiz": {
+    "question": "1984-yilda NASA koinotga yuborgan asalarilar vaznsizlik holatida nima qilishgan?",
+    "options": [
+      "In qura olmay, uyquga ketishgan",
+      "7 kun ichida mukammal olti burchakli in qurishgan",
+      "Asal ishlab chiqarishni ikki baravar oshirishgan",
+      "Uchish qobiliyatini butunlay yo'qotishgan"
+    ],
+    "correct_index": 1,
+    "explanation": "Asalarilar koinotdagi nolinchi gravitatsiyada ham moslashib, 7 kun ichida mukammal olti burchakli inlarini qurishgan."
+  }
+}
