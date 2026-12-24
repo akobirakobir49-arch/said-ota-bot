@@ -1822,5 +1822,13 @@
     "topic": "Tuxumni qaynatish kimyosi: Archilish siri va sarig'idagi yashil halqa",
     "title": "Tuxumni qaynatish sirlari va yashil halqa sababi",
     "message_id": 1830
+  },
+  {
+    "datetime": "2026-12-24T17:00:01+05:00",
+    "slot": "evening",
+    "category": "Baliq va dengiz mahsulotlari",
+    "topic": "Baliq ikrasi (Qora va Qizil ikra)",
+    "title": "Ikra haqida 4 ta hayratlanarli fakt",
+    "message_id": 1834
   }
 ]
