@@ -1814,5 +1814,13 @@
     "topic": "Tabiiy asal va uning yashirin mo'jizalari",
     "title": "Asal haqida 4 ta hayratlanarli fakt",
     "message_id": 1815
+  },
+  {
+    "datetime": "2026-12-24T09:00:02+05:00",
+    "slot": "morning",
+    "category": "Tuxum",
+    "topic": "Tuxumni qaynatish kimyosi: Archilish siri va sarig'idagi yashil halqa",
+    "title": "Tuxumni qaynatish sirlari va yashil halqa sababi",
+    "message_id": 1830
   }
 ]
