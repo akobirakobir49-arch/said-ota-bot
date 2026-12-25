@@ -1830,5 +1830,13 @@
     "topic": "Baliq ikrasi (Qora va Qizil ikra)",
     "title": "Ikra haqida 4 ta hayratlanarli fakt",
     "message_id": 1834
+  },
+  {
+    "datetime": "2026-12-25T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Un va non mahsulotlari",
+    "topic": "Birinchi nav (1-nav) va Oliy nav bug'doy uni o'rtasidagi yashirin biologik hamda oshxona kimyosi farqlari",
+    "title": "1-nav va Oliy nav un o'rtasidagi farqlar",
+    "message_id": 1842
   }
 ]
