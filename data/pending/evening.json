@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1846,
+  "topic": "Qo'y go'shti",
+  "category": "Qo'y go'shti",
+  "rubric": "facts",
+  "published_at": "2026-12-25T17:00:01+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-25T20:00:01+05:00",
+  "quiz": {
+    "question": "Insoniyat tarixidagi eng birinchi yozma oshpazlik retsepti qaysi taom haqida bo'lgan?",
+    "options": [
+      "Tovuq go'shti va sabzavotli sho'rva",
+      "Dimlangan qo'y go'shti yahnisi",
+      "Qovurilgan mol go'shti va guruch",
+      "Pechda pishirilgan baliq taomi"
+    ],
+    "correct_index": 1,
+    "explanation": "Miloddan avvalgi 1730-yilga oid Bobil mixxat lavhalarida saqlangan eng birinchi retsept aynan qo'y go'shti yahnisi bo'lgan."
+  }
+}
