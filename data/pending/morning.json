@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1872,
+  "topic": "Sharq xurmosi (Hurmo) kimyosi: Og'izni burishtirish sababi, fitobezoar xavfi va uni shirin qilish sirlari",
+  "category": "Mevalar (mavsumiy va import)",
+  "rubric": "useful",
+  "published_at": "2026-12-27T09:00:01+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-27T15:00:01+05:00",
+  "quiz": {
+    "question": "Qattiq va og‘izni burishtiradigan xurmoni uyda qanday qilib yumshoq va shirin qilish mumkin?",
+    "options": [
+      "Uni issiq suvda 1 soat qaynatish kerak",
+      "24 soatga muzxonaga qo‘yish yoki olma bilan qog‘oz xaltaga solish kerak",
+      "Quyosh nurida 5 kun davomida quritish kerak",
+      "Tuzli suvga bir necha soatga bo‘ktirib qo‘yish kerak"
+    ],
+    "correct_index": 1,
+    "explanation": "Muzxona sovuqligi yoki olmadan ajraladigan etilen gazi taninlarni erimaydigan holatga o‘tkazib, mevani shirin qiladi."
+  }
+}

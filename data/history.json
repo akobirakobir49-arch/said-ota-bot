@@ -1862,5 +1862,13 @@
     "topic": "Keshью (Cashew) yong'og'i",
     "title": "Keshyu haqida 4 ta hayratlanarli fakt",
     "message_id": 1864
+  },
+  {
+    "datetime": "2026-12-27T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Mevalar (mavsumiy va import)",
+    "topic": "Sharq xurmosi (Hurmo) kimyosi: Og'izni burishtirish sababi, fitobezoar xavfi va uni shirin qilish sirlari",
+    "title": "Sharq xurmosining sirlari va uni shirinlashtirish usuli",
+    "message_id": 1872
   }
 ]
