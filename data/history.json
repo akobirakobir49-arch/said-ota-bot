@@ -1878,5 +1878,13 @@
     "topic": "Sariyog' (Butter) va uning asrlar oshgan saqlanish sirlari",
     "title": "Sariyog' va uning saqlanish sirlari",
     "message_id": 1880
+  },
+  {
+    "datetime": "2026-12-28T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Oziq-ovqat xavfsizligi va sifatini tanlash",
+    "topic": "Tuzlangan (fermentlangan) karam: Qishki sut-kislotali fermentatsiya kimyosi, C vitamini saqlanishi va Botulizm xavfsizligi",
+    "title": "Tuzlangan karam siri",
+    "message_id": 1888
   }
 ]
