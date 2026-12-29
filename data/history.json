@@ -1902,5 +1902,13 @@
     "topic": "Muzlatilgan qatlama xamir (Puff pastry)",
     "title": "Muzlatilgan qatlama xamirni to'g'ri eritish siri",
     "message_id": 1912
+  },
+  {
+    "datetime": "2026-12-29T17:00:01+05:00",
+    "slot": "evening",
+    "category": "Tovuq go'shti va parranda",
+    "topic": "Tovuq go'shti va parranda",
+    "title": "Tovuq go'shti haqida 4 ta hayratlanarli fakt",
+    "message_id": 1923
   }
 ]
