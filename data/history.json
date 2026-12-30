@@ -1910,5 +1910,13 @@
     "topic": "Tovuq go'shti va parranda",
     "title": "Tovuq go'shti haqida 4 ta hayratlanarli fakt",
     "message_id": 1923
+  },
+  {
+    "datetime": "2026-12-30T09:00:02+05:00",
+    "slot": "morning",
+    "category": "Un va non mahsulotlari",
+    "topic": "Javdar noni (Rogannoy va Borodinskiy) kimyosi: Arabinoksilanlar, glikemik indeks va haqiqiy javdar nonini tanlash sirlari",
+    "title": "Javdar nonini to'g'ri tanlash sirlari",
+    "message_id": 1936
   }
 ]
