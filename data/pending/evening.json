@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1957,
+  "topic": "Pista (Pistachio)",
+  "category": "Quruq mevalar va yong'oqlar",
+  "rubric": "facts",
+  "published_at": "2026-12-31T17:00:02+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2026-12-31T20:00:02+05:00",
+  "quiz": {
+    "question": "Pista po‘chog‘i pishib yetilganda tabassum kabi chatnashi sababli Xitoyda u qanday nom olgan?",
+    "options": [
+      "Qirollik mevasi",
+      "Xursandchilik yong‘og‘i",
+      "Yashil mo‘jiza",
+      "Omad urug‘i"
+    ],
+    "correct_index": 1,
+    "explanation": "Pista pishganda po‘chog‘i kulayotgan og‘iz kabi qarsillab chatnaydi, shu sababli Xitoyda u 'xursandchilik yong‘og‘i' deb ataladi."
+  }
+}
