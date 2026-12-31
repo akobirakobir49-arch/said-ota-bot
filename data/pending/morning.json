@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1953,
+  "topic": "Muzlatilgan krevetkalar kimyosi: Pushti va kulrang krevetkalar farqi, E452 fosfatlari hamda muz glazuri sirlari",
+  "category": "Baliq va dengiz mahsulotlari",
+  "rubric": "useful",
+  "published_at": "2026-12-31T09:00:01+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2026-12-31T15:00:01+05:00",
+  "quiz": {
+    "question": "Do‘kondagi pushti rangli muzlatilgan krevetkalar haqida qaysi tasdiq to‘g‘ri?",
+    "options": [
+      "Ular dengizda shunday pushti rangda suzib yuradi",
+      "Ular allaqachon pishirilgan, qayta qaynatish shart emas",
+      "Ularni kamida 10 daqiqa suvda qaynatish kerak",
+      "Pushti rang ularning hali xom ekanligidan darak beradi"
+    ],
+    "correct_index": 1,
+    "explanation": "Pushti krevetkalar fabrikada 90-95°C issiq suvda blansh qilingan (pishirilgan). Ularni uzoq qaynatish go‘shtni qattiqlashtirib qo‘yadi."
+  }
+}

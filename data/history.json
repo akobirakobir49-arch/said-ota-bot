@@ -1926,5 +1926,13 @@
     "topic": "Grechka (Buckwheat)",
     "title": "Grechka haqida 4 ta hayratlanarli fakt",
     "message_id": 1947
+  },
+  {
+    "datetime": "2026-12-31T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Baliq va dengiz mahsulotlari",
+    "topic": "Muzlatilgan krevetkalar kimyosi: Pushti va kulrang krevetkalar farqi, E452 fosfatlari hamda muz glazuri sirlari",
+    "title": "Muzlatilgan krevetkalar siri",
+    "message_id": 1953
   }
 ]
