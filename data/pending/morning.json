@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1962,
+  "topic": "Dolchin (Cinnamon): Seylon va Kassiya o'rtasidagi kimyoviy farq hamda kumarin toksikligi",
+  "category": "Ziravorlar va kraviy o'tlar",
+  "rubric": "useful",
+  "published_at": "2027-01-01T09:00:02+05:00",
+  "poll_after_hours": 6.0,
+  "poll_due_at": "2027-01-01T15:00:02+05:00",
+  "quiz": {
+    "question": "Haqiqiy Seylon dolchini tayoqchasini ko‘rinishidan qanday ajratish mumkin?",
+    "options": [
+      "Ichi bo‘sh, yo‘g‘on va juda qattiq bir qatlamli naycha",
+      "Yupqa ko‘p qatlamli va barmoqlar bilan oson uvalanadi",
+      "To‘q qora rangli va o‘ta achchiq hidli silliq po‘stloq",
+      "Yaltiroq yuzali va singdirish uchun bolg‘a kerak bo‘ladi"
+    ],
+    "correct_index": 1,
+    "explanation": "Seylon dolchini ko‘p qatlamli yupqa papiros kabi o‘ralgan bo‘ladi va qo‘lda oson uvalanadi."
+  }
+}

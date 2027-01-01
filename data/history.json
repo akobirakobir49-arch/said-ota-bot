@@ -1942,5 +1942,13 @@
     "topic": "Pista (Pistachio)",
     "title": "Pista haqida 4 ta hayratlanarli fakt",
     "message_id": 1957
+  },
+  {
+    "datetime": "2027-01-01T09:00:02+05:00",
+    "slot": "morning",
+    "category": "Ziravorlar va kraviy o'tlar",
+    "topic": "Dolchin (Cinnamon): Seylon va Kassiya o'rtasidagi kimyoviy farq hamda kumarin toksikligi",
+    "title": "Seylon dolchinini tanlash sirlari",
+    "message_id": 1962
   }
 ]
