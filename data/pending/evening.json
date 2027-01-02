@@ -1,0 +1,20 @@
+{
+  "channel_message_id": 1971,
+  "topic": "Tuxumning yashirin muhandisligi va biologik sirlari",
+  "category": "Tuxum",
+  "rubric": "facts",
+  "published_at": "2027-01-02T17:00:02+05:00",
+  "poll_after_hours": 3.0,
+  "poll_due_at": "2027-01-02T20:00:02+05:00",
+  "quiz": {
+    "question": "Tuxum chaqilganda sarig‘i yonidagi oq buralgan ipcha (Chalaza) nimadan darak beradi?",
+    "options": [
+      "Tuxumning uzoq saqlanganidan",
+      "Tuxumning juda yangi va sifatli ekanidan",
+      "Tuxumning buzilganidan",
+      "Qobiqning juda qalinligidan"
+    ],
+    "correct_index": 1,
+    "explanation": "Chalaza iplari sariqni markazda tutib turadi. Tuxum qanchalik yangi bo‘lsa, bu iplar shunchalik yaqqol va qalin ko‘rinadi."
+  }
+}
