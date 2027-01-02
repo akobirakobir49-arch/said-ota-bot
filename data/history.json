@@ -1958,5 +1958,13 @@
     "topic": "Konservalangan tunets (Tuna) baliq",
     "title": "Konservalangan tunets baliq haqida hayratlanarli faktlar",
     "message_id": 1965
+  },
+  {
+    "datetime": "2027-01-02T09:00:01+05:00",
+    "slot": "morning",
+    "category": "Sabzavotlar va ko'katlar",
+    "topic": "Sarmsoq kimyosi: Alitsin moddasi va oshxonadagi «10 daqiqa qoidasi»",
+    "title": "Sarmsoq va 10 daqiqa qoidasi",
+    "message_id": 1968
   }
 ]
